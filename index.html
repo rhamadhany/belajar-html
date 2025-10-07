@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+
+<html lang="id">
+<head>
+    <title>Belajar HTML - Membuat TODO</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+</head>
+<body>
+<div class="container">
+    <h1 class="title">Daftar TODO</h1>
+
+    <!--    <input id="task-input" type="text" placeholder="Masukkan tugas baru..." aria-label="Masukkan tugas baru...">-->
+
+    <button id="add-todo"><i class="fas fa-pen-to-square"></i></button>
+    <ul id="todo-list">
+
+        <template id="template-todoItem">
+            <li class="todo-item">
+
+                <input type="checkbox" class="checkbox" aria-label="checkbox item">
+                <div class="todo-content">
+                    <h2 class="todo-title"></h2>
+                    <p class="todo-description"></p>
+
+                </div>
+            </li>
+
+        </template>
+    </ul>
+
+
+</div>
+
+</body>
+<script src="scripts/script.js" type="module"></script>
+
+</html>
